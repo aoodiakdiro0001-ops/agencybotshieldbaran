@@ -1,0 +1,4 @@
+# Example only - replace with your provider's current ranges.
+# Cloudflare: https://www.cloudflare.com/ips/   AWS: https://ip-ranges.amazonaws.com/ip-ranges.json
+20.171.0.0/16
+160.79.104.0/22
